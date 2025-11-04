@@ -1,4 +1,10 @@
-# Presensi Online RPL
+#<img width="1918" height="1079" alt="login" src="https://github.com/user-attachments/assets/441cac60-9c11-49b2-8c32-288f9eedfe3f" />
+ <img width="733" height="884" alt="dashboard" src="https://github.com/user-attachments/assets/81964957-cca5-4dd6-bad1-c630fb1e319e" />
+<img width="1912" height="1069" alt="data user" src="https://github.com/user-attachments/assets/53e6075f-1cbb-4aaf-86bf-e3f2f15aee0e" />
+<img width="1917" height="1042" alt="presensi " src="https://github.com/user-attachments/assets/ae296667-d220-4f52-a3c4-b3fc5925bc22" />
+<img width="1919" height="1076" alt="riwayat" src="https://github.com/user-attachments/assets/dbcb0998-bddc-4195-afdc-5f9ca6432406" />
+<img width="1844" height="994" alt="analisis" src="https://github.com/user-attachments/assets/a4249785-d11e-44ad-ade5-715c5fa72dd0" />
+Presensi Online RPL
 Aplikasi ini dibuat untuk latihan **Flutter UI (tanpa backend)** dalam rangka persiapan **Uji Kenaikan Level (UKL)**.  
 Proyek ini menampilkan simulasi aplikasi **Presensi Online RPL** dengan tampilan modern dan interaktif.
 
@@ -167,3 +173,5 @@ Nama: Talitha Aurely
 Kelas: XI RPL 7
 Sekolah: SMK TELKOM MALANG
 Tahun: 2025
+
+
